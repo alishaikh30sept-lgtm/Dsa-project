@@ -1,7 +1,12 @@
-
 public class Main {
 
     public static void main(String[] args) {
+
+        // Creating Customer
+        Customer customer = new Customer(1, "Ali");
+
+        System.out.println("===== CUSTOMER DETAILS =====");
+        customer.displayCustomer();
 
         // Creating Food Items
         FoodItem food1 = new FoodItem(1, "Burger", 500);
@@ -17,7 +22,7 @@ public class Main {
         manager.addFood(food3);
 
         // Searching Food
-        System.out.println("===== FOOD SEARCH =====");
+        System.out.println("\n===== FOOD SEARCH =====");
         manager.searchFood("Burger");
 
         // Creating First Order
